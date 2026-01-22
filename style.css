@@ -246,7 +246,20 @@
 
 /* Small Phones */
 @media (max-width: 430px) {
-   .micro{
+   .soft img{
+    width: 384px;
+   }
+    .nav-bar{
+    padding: 10px;
+   }
+   
+   
+    .end{
+    display: flex;
+    flex-wrap: wrap;
+   }
+   
+    .micro{
     display: none;
    }
    .remote{
@@ -288,15 +301,15 @@
     position:static;
     margin-top: 0;
     margin-left: 100px;
-    width: 400px;
+    width: 340px;
     border: 1px solid rgb(168, 157, 157);
 }
 .foot-links{
     display: block;
 }
 .gg img{
-    height: 400px;
-    width: 400px;
+    height: 254px;
+    width: 361px;
     margin-left: 10px;
 }
 .write{
@@ -342,6 +355,13 @@
 .soft{
     position: relative;
 }
+.soft{
+    width:640px;
+}
+.nav-bar{
+    gap: 90px;
+    padding: 10px;
+}
 .gg{
     position: static;
 }
@@ -353,7 +373,7 @@
     border: 1px solid rgb(168, 157, 157);
 }
 .gg img{
-    height: 250px;
+    height: 300px;
     margin-left: 10px;
 }
 
@@ -387,6 +407,9 @@
 .soft{
     position: relative;
 }
+.soft{
+    width: 600px;
+}
 .foot-links{
     display: block;
 }
@@ -401,7 +424,7 @@
     border: 1px solid rgb(168, 157, 157);
 }
 .gg img{
-    height: 350px;
+    height: 430px;
     margin-left: 10px;
 }
 
