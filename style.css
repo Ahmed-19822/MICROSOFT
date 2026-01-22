@@ -293,6 +293,7 @@
 }
 .soft{
     position: relative;
+    margin: 5px;
 }
 .gg{
     position: static;
@@ -357,6 +358,7 @@
 }
 .soft{
     width:640px;
+    margin: 5px;
 }
 .nav-bar{
     gap: 90px;
