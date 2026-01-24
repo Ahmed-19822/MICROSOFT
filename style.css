@@ -190,6 +190,9 @@
 .foot-links h3{
     color: rgb(109, 107, 102);
 }
+.color{
+    background-color: rgb(197, 197, 168);
+}
 .foot-links{
     display: flex;
     margin-top: 60px;
